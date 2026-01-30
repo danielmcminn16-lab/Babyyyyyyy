@@ -1,39 +1,150 @@
+valentine/
+│
+├── index.html
+├── memories.html
+├── valentine.html
+├── style.css
+└── images/
+    ├── photo1.jpg
+    ├── photo2.jpg
+    └── photo3.jpg
+body {
+  margin: 0;
+  font-family: 'Georgia', serif;
+  background: #fff0f5;
+  color: #5a1a2c;
+  text-align: center;
+}
+
+nav {
+  padding: 20px;
+}
+
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #b03060;
+  font-weight: bold;
+}
+
+h1 {
+  margin-top: 60px;
+  font-size: 2.5em;
+}
+
+p {
+  font-size: 1.2em;
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 30px;
+  padding: 15px 30px;
+  background: #b03060;
+  color: white;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 1.1em;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.gallery img {
+  width: 280px;
+  border-radius: 20px;
+}
+<!DOCTYPE html>
+<html>
+<head>
+  <title>For Baby ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="memories.html">Memories</a>
+  <a href="valentine.html">❤️</a>
+</nav>
+
 <h1>Hi Baby ❤️</h1>
 
 <p>
-I don’t say this enough, but loving you has been one of the best things in my life, every version of life feels better
-because you’re in it.
+From stadium days to quiet moments at home,  
+every memory with you is my favourite one.
 </p>
 
 <p>
-I made this just for you — a small reminder of us and how much you mean to me.
+This little space is just for us.
 </p>
 
+<a class="button" href="memories.html">Our Memories</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Our Memories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="memories.html">Memories</a>
+  <a href="valentine.html">❤️</a>
+</nav>
+
+<h1>Us 🥰</h1>
+
+<div class="gallery">
+  <img src="images/photo1.jpg">
+  <img src="images/photo2.jpg">
+  <img src="images/photo3.jpg">
+</div>
+
 <p>
-These are just a few moments, but they hold so much love.
-Every smile, every hug, every memory reminds me why I choose you —
-again and again.
+Every picture holds a thousand reasons  
+why I choose you, always.
 </p>
+
+<a class="button" href="valentine.html">One More Thing…</a>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Be My Valentine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
 <h1>Baby… 💌</h1>
 
 <p>
-You are my comfort, my laughter, my safe place.
-You love me in a way that feels amazing
-I’m so grateful for you.
+You are my safe place, my best friend,  
+and my favourite person in the world.
 </p>
 
 <p>
-Life with you is my favourite and loving you comes naturally to me.
-</p>
-
-<p>
-So I just want to ask you something simple,
-but very important to me…
+So I just want to ask…
 </p>
 
 <h1>Will you be my Valentine? ❤️</h1>
 
 <p>
-Always yours.
+Forever yours.
 </p>
+
+</body>
+</html>
